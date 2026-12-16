@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fitness Positive | Gym in Kolkata: Weight Training, Cardio &amp; Personal Training</title>
+<meta name="description" content="Fitness Positive is a gym in Kolkata for weight training, cardio, fat loss, personal training and nutrition consulting. Open Monday to Saturday, 6:00 AM to 10:30 PM. Enquire on WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f1317">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Fitness Positive">
+<meta property="og:title" content="Fitness Positive | Gym in Kolkata">
+<meta property="og:description" content="Weight training, cardio, fat loss, personal training and nutrition consulting in Kolkata. Open Monday to Saturday, 6:00 AM to 10:30 PM.">
+<meta property="og:image" content="img/hero.webp">
+<meta property="og:image:alt" content="The training floor at Fitness Positive, Kolkata">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fitness Positive | Gym in Kolkata">
+<meta name="twitter:description" content="Weight training, cardio, fat loss, personal training and nutrition consulting in Kolkata.">
+<meta name="twitter:image" content="img/hero.webp">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="img/logo.webp">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Fitness Positive",
+  "description": "Gym in Kolkata offering weight training, cardio, weight loss programmes, personal training and nutrition consulting.",
+  "telephone": "+919831885835",
+  "address": { "@type": "PostalAddress", "addressLocality": "Kolkata", "addressRegion": "West Bengal", "addressCountry": "IN" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 22.5288764, "longitude": 88.3933204 },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Fitness%20Positive%2022.5288764%2C88.3933204",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "06:00", "closes": "22:30" }
+  ],
+  "amenityFeature": [ { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true } ],
+  "sameAs": [
+    "https://www.instagram.com/fitnesspositivekolkata/",
+    "https://www.facebook.com/fitnesspositivekolkata/"
+  ]
+}
+</script>
+<style>
+/* Layout: editorial gym site. Split hero with a framed photo, a spec strip, an interactive zone viewer, row-based services, an enquiry builder and a map-led visit block. Single dark look by choice. */
+:root{
+  --bg:#0f1317;
+  --bg-2:#151b21;
+  --bg-3:#1c242b;
+  --line:#2a343c;
+  --fg:#F5F1E8;
+  --muted:#A8B0B6;
+  --gold:#E0B06A;
+  --gold-hi:#F4D9A1;
+  --on-gold:#17120a;
+  --wa:#25D366;
+  --on-wa:#06260f;
+  --display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  --ease:cubic-bezier(.22,1,.36,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.locked{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure,address{margin:0}
+ul,ol{padding:0;list-style:none}
+address{font-style:normal}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+::selection{background:var(--gold);color:var(--on-gold)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+
+.wrap{max-width:1280px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+@media (min-width:720px){.wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+@media (min-width:1100px){.wrap{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px))}}
+
+h1,h2{font-family:var(--display);font-weight:800;letter-spacing:.01em;line-height:.9;text-wrap:balance}
+.caps{text-transform:uppercase}
+.label{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.7rem 1.4rem;border-radius:3px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s,transform .35s var(--ease);text-align:center;position:relative;overflow:hidden}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn:active{transform:scale(.98);transition-duration:.12s}
+.btn::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;border-radius:inherit}
+.btn.flash{animation:cta-pop .6s var(--ease)}
+.btn.flash::after{animation:cta-flash .6s var(--ease)}
+@keyframes cta-flash{0%{opacity:.6}100%{opacity:0}}
+@keyframes cta-pop{0%{transform:scale(1)}30%{transform:scale(1.03)}100%{transform:scale(1)}}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:var(--on-gold)}
+.btn-gold:hover{background:var(--gold-hi)}
+.btn-wa{background:var(--wa);color:var(--on-wa)}
+.btn-wa:hover{background:var(--fg)}
+.btn-line{border-color:#4a5760;color:var(--fg)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-hi)}
+.btn-sm{min-height:44px;padding:.5rem 1.05rem;font-size:.88rem}
+
+/* Logo */
+.logo-ring{display:block;flex:none;border-radius:50%;overflow:hidden;background:#14181d;box-shadow:0 0 0 1px rgba(224,176,106,.4)}
+.logo-ring img{width:100%;height:100%;transform:scale(1.06)}
+
+/* Nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(15,19,23,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);opacity:0;transition:opacity .45s var(--ease)}
+.nav.scrolled::before,body.menu-open .nav::before{opacity:1}
+.prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;will-change:transform;pointer-events:none}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand .logo-ring{width:44px;height:44px}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:.07em;text-transform:uppercase;line-height:1;color:var(--gold-hi)}
+.nav-links{display:none;gap:.25rem}
+.nav-links a{padding:.5rem .85rem;font-size:.92rem;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--gold-hi)}
+.nav-cta{display:none}
+.menu-btn{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:transparent;display:inline-flex;align-items:center;justify-content:center}
+.menu-btn span{position:relative;width:16px;height:1.5px;background:var(--fg);transition:background .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1.5px;background:var(--fg);transition:transform .3s var(--ease)}
+.menu-btn span::before{transform:translateY(-5px)}
+.menu-btn span::after{transform:translateY(5px)}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:rotate(-45deg)}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem var(--gutter-r) 1.5rem var(--gutter);display:grid}
+.menu-panel a:not(.btn){font-family:var(--display);font-weight:800;font-size:2rem;text-transform:uppercase;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.menu-panel .btn{margin-top:1.25rem}
+@media (min-width:1024px){
+  .nav-links,.nav-cta{display:flex}
+  .menu-btn,.menu-panel{display:none!important}
+}
+
+/* Status pill */
+.pill{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;color:#d9dde0;background:var(--bg-2)}
+.pill i{position:relative;width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.is-open .pill i,.pill.is-open i{background:#4ade80}
+.pill.is-open i::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #4ade80;opacity:0;animation:radar 2.6s var(--ease) infinite}
+@keyframes radar{0%{transform:scale(1);opacity:.45}100%{transform:scale(3.4);opacity:0}}
+
+/* Photo grading */
+.graded{position:relative;overflow:hidden;background:var(--bg-3)}
+.graded img{filter:contrast(1.08) saturate(1.06) brightness(.97) sepia(.1)}
+.graded::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 125% 105% at 50% 45%,transparent 52%,rgba(15,19,23,.78) 100%),linear-gradient(180deg,rgba(224,176,106,.06),rgba(15,19,23,.0) 40%,rgba(15,19,23,.5) 100%)}
+.tag{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .85rem;border-radius:999px;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg);background:rgba(15,19,23,.5);border:1px solid rgba(244,217,161,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Reveal */
+.reveal{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.pre{opacity:0;transform:translateY(20px)}
+.stage.reveal{transition:clip-path .65s var(--ease)}
+.stage.reveal.pre{opacity:1;transform:none;clip-path:inset(8% 0 0 0)}
+.stage.reveal:not(.pre){clip-path:inset(0 0 0 0)}
+.stage.reveal.pre .fg{transform:scale(1.05)}
+
+/* Hero */
+.hero{padding-block:clamp(2.5rem,6vw,5rem) clamp(3rem,7vw,6rem)}
+.hero-grid{display:grid;gap:3rem;align-items:center}
+@media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:4.5rem}}
+.hero h1{margin-top:1.5rem;font-size:clamp(3.7rem,10.5vw,7.2rem);line-height:.85}
+.ln{display:block;overflow:hidden;padding-block:.05em;margin-block:-.05em}
+.ln>span{display:block;animation:line-up .6s var(--ease) both;animation-delay:calc(130ms + var(--i)*90ms)}
+.ln.g{color:var(--gold)}
+.fx{animation:fade-up .6s var(--ease) both;animation-delay:var(--d,0ms)}
+@keyframes line-up{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fade-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+.lede{margin-top:1.75rem;max-width:31rem;font-size:clamp(1.02rem,1.4vw,1.18rem);color:#d9dde0}
+.actions{margin-top:2.1rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-fig{position:relative;margin:0 14px 14px 0}
+.hero-fig::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);border-radius:4px;opacity:.55}
+.hero-fig .graded{position:relative;z-index:1;border-radius:4px;aspect-ratio:4/3}
+@media (min-width:960px){.hero-fig .graded{aspect-ratio:4/5}}
+.hero-fig{animation:fade-in .6s var(--ease) both;animation-delay:120ms}
+.hero-fig img{width:100%;height:100%;object-fit:cover;object-position:56% 50%;animation:settle 1.2s ease-out both;will-change:transform}
+.hero-fig .tag{left:1rem;bottom:1rem}
+
+/* Spec strip */
+.specs{border-block:1px solid var(--line);background:var(--line)}
+.specs-in{display:grid;grid-template-columns:1fr 1fr;gap:1px}
+.specs-in>*{background:var(--bg-2);padding:1.3rem 1.2rem}
+.spec-label{grid-column:1/-1;font-family:var(--display);font-weight:800;font-size:1.5rem;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);padding-block:1rem}
+.spec:last-child{grid-column:1/-1}
+.spec .k{display:block;font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.spec b{display:block;margin-top:.35rem;font-family:var(--display);font-weight:800;font-size:1.65rem;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;color:var(--gold-hi);font-variant-numeric:tabular-nums}
+.spec span.v{display:block;margin-top:.2rem;font-size:.86rem;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (min-width:1000px){
+  .specs-in{grid-template-columns:auto repeat(5,minmax(0,1fr))}
+  .specs-in>*{padding:1.5rem 1.4rem}
+  .spec-label{grid-column:auto;display:flex;align-items:center;padding-left:max(48px,env(safe-area-inset-left,0px));font-size:1.35rem;line-height:1}
+  .spec:last-child{grid-column:auto}
+}
+
+/* Sections */
+.sec{padding-block:clamp(4.5rem,9vw,8rem)}
+
+/* Zone viewer */
+.sc-grid,.train-grid,.visit-grid,.hero-grid,.join{min-width:0}
+.sc-grid>*,.train-grid>*,.visit-grid>*,.hero-grid>*,.join>*{min-width:0}
+.sc-grid{display:grid;gap:2rem}
+@media (min-width:960px){.sc-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4rem;align-items:start}}
+.h-mixed{font-size:clamp(3rem,7vw,5.6rem)}
+.sc-side p.intro{margin-top:1.1rem;color:var(--muted);max-width:24rem}
+.zones{margin-top:1.75rem;display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none}
+.zones::-webkit-scrollbar{display:none}
+.zone{flex:none;text-align:left;background:transparent;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;color:var(--muted);font-size:.9rem;transition:color .2s,border-color .2s,background .2s}
+.zone[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold);font-weight:600}
+.zone .z-desc{display:none}
+@media (min-width:960px){
+  .zones{flex-direction:column;gap:0;overflow:visible;border-top:1px solid var(--line);padding:0}
+  .zone{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:1.1rem 0 1.1rem 1.1rem;position:relative;background:transparent!important;color:var(--muted)}
+  .zone::before{content:"";position:absolute;left:0;top:1.1rem;bottom:1.1rem;width:2px;background:transparent;transition:background .25s}
+  .zone .z-name{display:block;font-family:var(--display);font-weight:800;font-size:1.7rem;text-transform:uppercase;line-height:1;letter-spacing:.02em}
+  .zone .z-desc{display:block;margin-top:.4rem;font-size:.88rem;line-height:1.5}
+  .zone:hover{color:var(--fg)}
+  .zone[aria-pressed="true"]{color:var(--fg);font-weight:400}
+  .zone[aria-pressed="true"]::before{background:var(--gold)}
+}
+.stage{position:relative;height:clamp(380px,100vw,560px);border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--bg-3)}
+@media (min-width:960px){.stage{height:min(74vh,660px)}}
+.stage-open{position:absolute;inset:0;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.stage-open::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 125% 105% at 50% 45%,transparent 55%,rgba(15,19,23,.7) 100%)}
+.stage .bg{position:absolute;inset:-8%;width:116%;height:116%;max-width:none;object-fit:cover;filter:blur(26px) brightness(.45) saturate(1.2)}
+.stage .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:contrast(1.08) saturate(1.06) brightness(.97) sepia(.1);transition:opacity .35s var(--ease),transform .65s var(--ease)}
+@media (hover:hover){.stage-open:hover .fg{transform:scale(1.04)}}
+.stage.swap .fg{opacity:0;transform:scale(1.05)}
+.stage.swap .bg{opacity:0}
+.stage .bg{transition:opacity .35s var(--ease)}
+.stage .tag{left:1rem;bottom:1rem;transition:transform .4s var(--ease),border-color .3s,background-color .3s}
+@media (hover:hover){.stage:hover #stageTag{transform:translateY(-4px);border-color:var(--gold);background:rgba(28,36,43,.72)}}
+.stage .count{left:auto;bottom:auto;right:1rem;top:1rem;font-variant-numeric:tabular-nums}
+
+/* Train rows */
+.train-grid{display:grid;gap:3rem}
+@media (min-width:960px){.train-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:5rem}.train-lead{position:sticky;top:110px;align-self:start}}
+.statement{font-weight:500;font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.statement em{font-style:normal;color:var(--gold)}
+.train-lead p.small{margin-top:1.5rem;color:var(--muted);max-width:24rem}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem 1rem;align-items:center;padding:1.5rem 0;border-bottom:1px solid var(--line);transition:border-color .3s}
+.row .r-name,.row .r-desc{transition:transform .45s var(--ease)}
+.row:hover{border-bottom-color:var(--gold)}
+@media (hover:hover){.row:hover .r-name,.row:hover .r-desc{transform:translateX(12px)}}
+.row .r-name{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.5vw,3.2rem);text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.row .r-desc{grid-column:1;color:var(--muted);font-size:.95rem;max-width:32rem}
+.row svg{grid-column:2;grid-row:1/3;width:26px;height:26px;color:var(--gold);opacity:.45;transform:translateX(-8px);transition:transform .45s var(--ease),opacity .3s}
+.row:hover svg{opacity:1;transform:none}
+
+/* Enquiry builder */
+.join-sec{padding-top:0}
+.join{display:grid;gap:3rem;border:1px solid var(--line);border-radius:6px;background:linear-gradient(135deg,var(--bg-2),var(--bg));padding:clamp(1.5rem,5vw,3.5rem)}
+@media (min-width:980px){.join{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4rem;align-items:start}}
+.join-copy .logo-ring{width:clamp(120px,16vw,170px);height:clamp(120px,16vw,170px)}
+.join h2{margin-top:1.75rem;font-size:clamp(2.8rem,6vw,4.8rem)}
+.join-copy p{margin-top:1.1rem;color:var(--muted);max-width:26rem}
+.enq{display:grid;gap:1.6rem}
+.enq fieldset{border:0;padding:0;margin:0;min-width:0}
+.enq legend{padding:0;margin-bottom:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:flex;flex-direction:column;min-height:44px;justify-content:center;padding:.55rem 1.05rem;border:1px solid var(--line);border-radius:4px;font-size:.92rem;transition:border-color .3s,background-color .3s,color .3s,transform .35s var(--ease)}
+@media (hover:hover){.chip:hover span{transform:translateY(-2px)}}
+.chip:active span{transform:scale(.98);transition-duration:.12s}
+.chip small{font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip:hover span{border-color:var(--muted)}
+.chip input:checked + span{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.chip input:checked + span small{color:rgba(23,18,10,.75)}
+.chip input:focus-visible + span{outline:2px solid var(--gold);outline-offset:3px}
+.field input[type=text]{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--fg);font:inherit;font-size:1.05rem;padding:.55rem 0 .75rem;border-radius:0;transition:border-color .2s}
+.field input::placeholder{color:#6f7a82}
+.field input:focus{outline:none;border-bottom-color:var(--gold)}
+.msg{background:var(--bg);border:1px dashed #3a4650;border-radius:4px;padding:1rem 1.1rem;font-size:.92rem;color:#d9dde0;white-space:pre-wrap;word-break:break-word;min-height:7.5rem}
+.enq-foot{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
+.enq-foot small{color:var(--muted);font-size:.82rem}
+
+/* Visit */
+.visit-grid{display:grid;gap:2.5rem}
+@media (min-width:980px){.visit-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:4rem;align-items:start}}
+.visit h2{font-size:clamp(2.8rem,6vw,4.8rem);text-transform:none}
+.map-frame{position:relative;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg-3);height:320px}
+@media (min-width:980px){.map-frame{height:auto;aspect-ratio:4/3}}
+.map-fallback{margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;color:var(--muted);font-size:.85rem}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.75) contrast(.95)}
+.info .pill{margin-top:1.25rem}
+.hours{margin-top:1.75rem;border-top:1px solid var(--line)}
+.hours .r{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.hours .r span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}
+.hours .r.today,.hours .r.today span:last-child{color:var(--gold)}
+.contact{margin-top:1.75rem;display:grid;gap:.4rem;font-size:.95rem;color:var(--muted)}
+.contact b{color:var(--fg);font-weight:600;font-size:1.1rem;font-variant-numeric:tabular-nums;user-select:all}
+.social{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.social a{display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:0 1rem;border:1px solid var(--line);border-radius:3px;font-size:.9rem;transition:border-color .2s}
+.social a:hover{border-color:var(--gold)}
+.social svg{width:18px;height:18px;flex:none}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding-block:2.5rem calc(5.5rem + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.85rem}
+@media (min-width:1024px){footer{padding-bottom:2.5rem}}
+.foot{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+.foot a,.link-btn{text-decoration:underline;text-underline-offset:3px}
+.foot-brand{display:flex;align-items:center;gap:.8rem}
+.foot-brand .logo-ring{width:40px;height:40px}
+.link-btn{background:none;border:0;padding:0;color:inherit;font-size:inherit}
+.link-btn:hover,.foot a:hover{color:var(--gold-hi)}
+
+/* Floating WhatsApp (phones and tablets only) */
+.float-wa{position:fixed;z-index:40;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:.55rem;min-height:52px;padding:0 1.15rem;border-radius:999px;background:var(--wa);color:var(--on-wa);font-weight:600;font-size:.92rem;box-shadow:0 10px 30px -8px rgba(0,0,0,.7);transition:opacity .25s,transform .25s var(--ease)}
+.float-wa svg{width:22px;height:22px}
+.float-wa.away,body.menu-open .float-wa{opacity:0;transform:translateY(12px);pointer-events:none}
+@media (min-width:1024px){.float-wa{display:none}}
+
+/* Lightbox + modal */
+.lb,.modal{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;background:rgba(7,10,12,.94);opacity:0;transition:opacity .4s var(--ease)}
+.lb.show,.modal.show{opacity:1}
+.lb figure{position:relative;max-width:min(1200px,94vw);max-height:84vh;display:flex;flex-direction:column;align-items:center;gap:.9rem;transform:scale(.96);transition:transform .45s var(--ease);touch-action:pan-y}
+.lb.show figure{transform:none}
+.lb img{max-width:100%;max-height:76vh;width:auto;height:auto;border-radius:3px;filter:contrast(1.06) saturate(1.05) sepia(.08);user-select:none;-webkit-user-drag:none}
+.lb img.sw{animation:lb-in .4s var(--ease)}
+@keyframes lb-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.lb figcaption{font-size:.88rem;color:var(--muted);text-align:center}
+.lb figcaption b{color:var(--fg);font-weight:600;margin-right:.6rem}
+.lb-btn{position:absolute;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid rgba(244,217,161,.3);background:rgba(15,19,23,.7);display:grid;place-items:center;transition:border-color .3s,background-color .3s,transform .35s var(--ease)}
+.lb-btn:active{transform:scale(.94)}
+.lb-btn:hover{border-color:var(--gold);background:rgba(28,36,43,.9)}
+.lb-btn svg{width:20px;height:20px}
+.lb-close{top:max(16px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+.lb-prev{left:max(12px,env(safe-area-inset-left,0px));top:50%;margin-top:-24px}
+.lb-next{right:max(12px,env(safe-area-inset-right,0px));top:50%;margin-top:-24px}
+.lb-count{position:absolute;top:max(26px,calc(env(safe-area-inset-top,0px) + 10px));left:max(20px,env(safe-area-inset-left,0px));font-size:.8rem;letter-spacing:.14em;color:var(--muted);font-variant-numeric:tabular-nums}
+.modal{padding:1rem}
+.modal-card{position:relative;width:min(460px,100%);background:var(--bg-2);border:1px solid var(--line);border-radius:6px;padding:2rem 1.75rem;transform:translateY(12px) scale(.98);transition:transform .45s var(--ease)}
+.modal.show .modal-card{transform:none}
+.modal-card h2{font-size:2.4rem;text-transform:uppercase}
+.modal-card p{margin-top:1rem;color:var(--muted)}
+.modal-card .actions{margin-top:1.5rem}
+.modal-card .lb-btn{top:12px;right:12px;width:44px;height:44px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal.pre,.stage.reveal.pre{opacity:1;transform:none;clip-path:none}.stage.reveal.pre .fg{transform:none}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="prog" id="prog" aria-hidden="true"></span>
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Fitness Positive, back to top">
+      <span class="logo-ring"><img src="img/logo.webp" width="640" height="638" alt=""></span>
+      <b>Fitness Positive</b>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#floor">The floor</a>
+      <a href="#train">Training</a>
+      <a href="#join">Plan a visit</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="btn btn-wa btn-sm nav-cta" href="https://wa.me/919831885835?text=Hi%20Fitness%20Positive%2C%20I%27d%20like%20to%20know%20more%20about%20joining." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.3z"/></svg>
+      WhatsApp</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span></span></button>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <a href="#floor">The floor</a>
+    <a href="#train">Training</a>
+    <a href="#join">Plan a visit</a>
+    <a href="#visit">Find us</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill fx" style="--d:0ms" data-status-wrap><i></i><span data-status>Open Monday to Saturday, 6:00 AM to 10:30 PM</span></p>
+      <h1 class="caps"><span class="ln" style="--i:0"><span>Think</span></span><span class="ln" style="--i:1"><span>positive.</span></span><span class="ln g" style="--i:2"><span>Train</span></span><span class="ln g" style="--i:3"><span>hard.</span></span></h1>
+      <p class="lede fx" style="--d:560ms">A gym in Kolkata for weight training, cardio and fat loss, with personal training and nutrition consulting for anyone who wants a plan to follow.</p>
+      <div class="actions fx" style="--d:640ms">
+        <a class="btn btn-gold" href="#join">Plan your visit</a>
+        <a class="btn btn-line" href="#floor">See the floor</a>
+      </div>
+    </div>
+    <figure class="hero-fig">
+      <div class="graded">
+        <img src="img/hero.webp" width="1360" height="1020" alt="The training floor at Fitness Positive with red racks, machines and a green turf lane" fetchpriority="high">
+        <span class="tag">Training floor · Kolkata</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="specs" aria-label="Floor standards">
+  <div class="specs-in" data-stagger>
+    <div class="spec-label">Floor standards</div>
+    <div class="spec"><span class="k">Hours</span><b>Mon – Sat</b><span class="v">6:00 AM – 10:30 PM</span></div>
+    <div class="spec"><span class="k">Every day open</span><b>16½ hrs</b><span class="v">Closed on Sundays</span></div>
+    <div class="spec"><span class="k">Connected</span><b>Wi-Fi</b><span class="v">Available in the gym</span></div>
+    <div class="spec"><span class="k">Coaching</span><b>Personal training</b><span class="v">One-to-one guidance</span></div>
+    <div class="spec"><span class="k">Nutrition</span><b>Consulting</b><span class="v">Diet advice for your goal</span></div>
+  </div>
+</section>
+
+<section class="sec" id="floor">
+  <div class="wrap sc-grid">
+    <div class="sc-side reveal">
+      <h2 class="h-mixed">Inside the floor.</h2>
+      <p class="intro">Four zones in one open space. Pick a zone to see it, then tap the photo to view it full screen.</p>
+      <div class="zones" id="zones" role="group" aria-label="Gym zones"></div>
+    </div>
+    <div class="stage reveal" id="stage">
+      <button class="stage-open" id="stageOpen" type="button" aria-label="Open photo full screen">
+        <img class="bg" id="stageBg" alt="" aria-hidden="true">
+        <img class="fg" id="stageImg" alt="">
+      </button>
+      <span class="tag" id="stageTag"></span>
+      <span class="tag count" id="stageCount"></span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="train" style="padding-top:0">
+  <div class="wrap train-grid">
+    <div class="train-lead reveal">
+      <p class="statement">Build strength, lose weight, and get <em>coaching and nutrition advice</em> under the same roof.</p>
+      <p class="small">Choose what you are here for and we will start your WhatsApp message with it.</p>
+    </div>
+    <ul class="rows" data-stagger>
+      <li><a class="row" href="#join" data-goal="strength"><span class="r-name">Weight training</span><span class="r-desc">Free weights, racks and machines for building strength.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a class="row" href="#join" data-goal="general"><span class="r-name">Cardio</span><span class="r-desc">Cardio equipment for stamina, fitness and burning calories.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a class="row" href="#join" data-goal="fat"><span class="r-name">Weight loss</span><span class="r-desc">Programmes built around losing weight steadily.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a class="row" href="#join" data-goal="coach"><span class="r-name">Personal training</span><span class="r-desc">One-to-one guidance from a trainer, built around you.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a class="row" href="#join"><span class="r-name">Nutrition consulting</span><span class="r-desc">Diet advice to match your training and your goal.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec join-sec" id="join">
+  <div class="wrap">
+    <div class="join reveal">
+      <div class="join-copy">
+        <span class="logo-ring"><img src="img/logo.webp" width="640" height="638" alt="Fitness Positive logo: a gold ring around a man and a woman standing back to back" loading="lazy"></span>
+        <h2 class="caps">Plan your first visit.</h2>
+        <p>Tell us your goal and the time that suits you. We will open WhatsApp with your message ready to send.</p>
+      </div>
+      <form class="enq" id="enq" novalidate>
+        <fieldset>
+          <legend class="label">Your main goal</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="goal" value="strength"><span>Strength &amp; muscle</span></label>
+            <label class="chip"><input type="radio" name="goal" value="fat"><span>Fat loss</span></label>
+            <label class="chip"><input type="radio" name="goal" value="coach"><span>Personal coaching</span></label>
+            <label class="chip"><input type="radio" name="goal" value="general"><span>General fitness</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="label">Preferred time</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="slot" value="morning"><span>Morning<small>6 – 11 AM</small></span></label>
+            <label class="chip"><input type="radio" name="slot" value="afternoon"><span>Afternoon<small>11 AM – 4 PM</small></span></label>
+            <label class="chip"><input type="radio" name="slot" value="evening"><span>Evening<small>4 – 10:30 PM</small></span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label class="label" for="enqName" style="display:block;margin-bottom:.4rem">Your name (optional)</label>
+          <input type="text" id="enqName" name="name" autocomplete="given-name" placeholder="First name" maxlength="40">
+        </div>
+        <div>
+          <div class="label" style="margin-bottom:.6rem">Your message</div>
+          <div class="msg" id="msgPreview" aria-live="polite"></div>
+        </div>
+        <div class="enq-foot">
+          <a class="btn btn-wa" id="waLink" href="https://wa.me/919831885835" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.3z"/></svg>
+            Send on WhatsApp</a>
+          <small>Opens WhatsApp. Nothing is sent until you press send there.</small>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit" style="padding-top:0">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <div class="map-frame"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.341507671875!2d88.39332044598832!3d22.528876426885255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02774722d220f1%3A0xaa80ca4ca15cf21a!2sFitness%20Positive!5e0!3m2!1sen!2sin!4v1797356747661!5m2!1sen!2sin" title="Fitness Positive on Google Maps" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="map-fallback"><span>Map not loading? Open the location directly.</span><a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Fitness%20Positive%2022.5288764%2C88.3933204" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </div>
+    <div class="info reveal" id="hoursBlock">
+      <h2>Where to find us.</h2>
+      <p class="pill" data-status-wrap><i></i><span data-status>Open Monday to Saturday, 6:00 AM to 10:30 PM</span></p>
+      <div class="hours" id="hours" data-stagger>
+        <div class="r" data-d="1"><span>Monday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="2"><span>Tuesday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="3"><span>Wednesday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="4"><span>Thursday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="5"><span>Friday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="6"><span>Saturday</span><span>6:00 AM – 10:30 PM</span></div>
+        <div class="r" data-d="0"><span>Sunday</span><span>Closed</span></div>
+      </div>
+      <div class="contact">
+        <span>WhatsApp</span>
+        <b>98318 85835</b>
+      </div>
+      <div class="actions" style="margin-top:1.25rem">
+        <a class="btn btn-wa" href="https://wa.me/919831885835?text=Hi%20Fitness%20Positive%2C%20I%27d%20like%20to%20visit.%20What%20time%20should%20I%20come%3F" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+      <div class="social">
+        <a href="https://www.instagram.com/fitnesspositivekolkata/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+        <a href="https://www.facebook.com/fitnesspositivekolkata/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg>Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="foot-brand"><span class="logo-ring"><img src="img/logo.webp" width="640" height="638" alt="" loading="lazy"></span><span>© <span id="yr">2026</span> Fitness Positive, Kolkata</span></span>
+    <span><a href="https://www.instagram.com/fitnesspositivekolkata/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/fitnesspositivekolkata/" target="_blank" rel="noopener">Facebook</a> · Website by <button class="link-btn" id="orbixOpen" type="button" aria-haspopup="dialog">ORBIX Digital Studio</button></span>
+  </div>
+</footer>
+
+<a class="float-wa" id="floatWa" href="https://wa.me/919831885835?text=Hi%20Fitness%20Positive%2C%20I%27d%20like%20to%20know%20more%20about%20joining." target="_blank" rel="noopener" aria-label="Message Fitness Positive on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.3z"/></svg>
+  WhatsApp
+</a>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close photo viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <figure id="lbFig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<div class="modal" id="orbixModal" hidden role="dialog" aria-modal="true" aria-labelledby="orbixTitle">
+  <div class="modal-card">
+    <button class="lb-btn" id="orbixClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h2 id="orbixTitle">ORBIX Digital Studio</h2>
+    <p>An independent digital studio in India that designs and builds modern websites for gyms, local businesses and growing brands.</p>
+    <div class="actions" id="orbixActions"></div>
+  </div>
+</div>
+
+<script>
+/* Studio contact for the credit dialog. Leave blank to show the description only. */
+var ORBIX = { whatsapp: "", email: "" };
+
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WA = '919831885835';
+
+  /* ---------- Open / closed status (Asia/Kolkata) ---------- */
+  var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  function ist() {
+    var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    var g = function (t) { return p.filter(function (x) { return x.type === t; })[0].value; };
+    return { d: DAYS.indexOf(g('weekday')), m: (parseInt(g('hour'), 10) % 24) * 60 + parseInt(g('minute'), 10) };
+  }
+  function renderStatus() {
+    try {
+      var t = ist(), open = t.d !== 0 && t.m >= 360 && t.m < 1350, text;
+      if (open) text = 'Open now · until 10:30 PM';
+      else if (t.d === 0) text = 'Closed today · Opens Monday 6:00 AM';
+      else if (t.m < 360) text = 'Closed · Opens 6:00 AM';
+      else if (t.d === 6) text = 'Closed · Opens Monday 6:00 AM';
+      else text = 'Closed · Opens tomorrow 6:00 AM';
+      $$('[data-status]').forEach(function (el) { el.textContent = text; });
+      $$('[data-status-wrap]').forEach(function (el) { el.classList.toggle('is-open', open); });
+      $$('#hours .r').forEach(function (r) { r.classList.toggle('today', +r.getAttribute('data-d') === t.d); });
+    } catch (e) {}
+  }
+  renderStatus();
+  setInterval(renderStatus, 30000);
+
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = $('#menuBtn'), menuPanel = $('#menuPanel');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menuPanel.hidden = !open;
+    document.body.classList.toggle('menu-open', open);
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  $$('a', menuPanel).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  /* ---------- Reveal on scroll (once, staggered 60ms, capped at 300ms) ---------- */
+  var nav = $('#nav'), prog = $('#prog');
+  $$('[data-stagger]').forEach(function (g) {
+    Array.prototype.forEach.call(g.children, function (c, i) { c.classList.add('reveal'); c.style.transitionDelay = Math.min(i * 60, 300) + 'ms'; });
+  });
+  if ('IntersectionObserver' in window && !reduce) {
+    var pending = [];
+    var reveal = function (t) {
+      var i = pending.indexOf(t); if (i < 0) return;
+      pending.splice(i, 1); rio.unobserve(t);
+      (t.hasAttribute('data-stagger') ? Array.prototype.slice.call(t.children) : [t]).forEach(function (n) {
+        n.classList.remove('pre');
+        setTimeout(function () { n.style.transitionDelay = ''; }, 1100);
+      });
+    };
+    var rio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) reveal(e.target); });
+    }, { threshold: 0.12 });
+    var seen = function (el) { return el.getBoundingClientRect().top > window.innerHeight * 0.92; };
+    $$('.reveal:not([data-stagger] > *)').concat($$('[data-stagger]')).forEach(function (el) {
+      if (!seen(el)) return;
+      if (el.hasAttribute('data-stagger')) Array.prototype.forEach.call(el.children, function (c) { c.classList.add('pre'); });
+      else el.classList.add('pre');
+      pending.push(el); rio.observe(el);
+    });
+    /* Safety net: anything already scrolled past (fast jumps, anchor links) is revealed. */
+    window.__sweep = function () { pending.slice().forEach(function (el) { if (el.getBoundingClientRect().top < window.innerHeight * 0.5) reveal(el); }); };
+  }
+
+  /* ---------- Header surface + scroll progress (rAF) ---------- */
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.pageYOffset || 0, max = document.documentElement.scrollHeight - window.innerHeight;
+      nav.classList.toggle('scrolled', y > 40);
+      prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+      if (window.__sweep) window.__sweep();
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* ---------- Floating WhatsApp: hide near join, hours and footer ---------- */
+  var floatWa = $('#floatWa');
+  if ('IntersectionObserver' in window) {
+    var hits = {};
+    var fio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { hits[e.target.id || 'footer'] = e.isIntersecting; });
+      var any = Object.keys(hits).some(function (k) { return hits[k]; });
+      floatWa.classList.toggle('away', any);
+    }, { threshold: 0.01 });
+    ['#join', '#visit', 'footer'].forEach(function (s) { var el = $(s); if (el) fio.observe(el); });
+  }
+
+  /* ---------- Zone viewer + lightbox ---------- */
+  var ZONES = [
+    { src: 'img/floor.webp', name: 'Turf & Functional Lane', desc: 'A turf lane for conditioning, with racks and a bench alongside.', alt: 'Training floor with a turf lane, power racks, a Smith machine and an adjustable bench' },
+    { src: 'img/rack.webp', name: 'Free Weights & Racks', desc: 'Power racks, plates and lifting belts, with a cable station beside them.', alt: 'Cable station and power racks with weight plates and lifting belts' },
+    { src: 'img/smith.webp', name: 'Smith & Cable Station', desc: 'A plate-loaded Smith machine with bench space around it.', alt: 'Smith machine with a blue weight plate loaded' },
+    { src: 'img/hall.webp', name: 'Main Training Hall', desc: 'The open hall with benches and machines under bright lights.', alt: 'Open gym hall with benches, machines and ceiling lights' }
+  ];
+  var cur = 0, stage = $('#stage'), fg = $('#stageImg'), bg = $('#stageBg'), tag = $('#stageTag'), cnt = $('#stageCount'), zonesEl = $('#zones');
+  ZONES.forEach(function (z, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'zone'; b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = '<span class="z-name"></span><span class="z-desc"></span>';
+    b.firstChild.textContent = z.name; b.lastChild.textContent = z.desc;
+    b.addEventListener('click', function () { show(i); });
+    zonesEl.appendChild(b);
+  });
+  function show(i, instant) {
+    cur = (i + ZONES.length) % ZONES.length;
+    var z = ZONES[cur];
+    $$('.zone', zonesEl).forEach(function (b, k) { b.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
+    tag.textContent = z.name;
+    cnt.textContent = (cur + 1) + ' / ' + ZONES.length;
+    var apply = function () {
+      fg.src = z.src; bg.src = z.src; fg.alt = z.alt;
+      var done = function () { stage.classList.remove('swap'); };
+      if (fg.complete) done(); else fg.onload = done;
+    };
+    if (instant || reduce) apply(); else { stage.classList.add('swap'); setTimeout(apply, 240); }
+  }
+  show(0, true);
+
+  var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), lbCount = $('#lbCount'), lastFocus = null, lbIdx = 0;
+  function lbSet(i) {
+    lbIdx = (i + ZONES.length) % ZONES.length;
+    var z = ZONES[lbIdx];
+    lbImg.src = z.src; lbImg.alt = z.alt;
+    lbCap.innerHTML = '<b></b><span></span>';
+    lbCap.firstChild.textContent = z.name; lbCap.lastChild.textContent = z.desc;
+    lbCount.textContent = (lbIdx + 1) + ' / ' + ZONES.length;
+    if (!reduce) { lbImg.classList.remove('sw'); void lbImg.offsetWidth; lbImg.classList.add('sw'); }
+  }
+  function lbOpen() {
+    lastFocus = document.activeElement;
+    lbSet(cur); lb.hidden = false;
+    document.body.classList.add('locked');
+    requestAnimationFrame(function () { lb.classList.add('show'); });
+    $('#lbClose').focus();
+  }
+  function lbClose() {
+    lb.classList.remove('show'); document.body.classList.remove('locked');
+    setTimeout(function () { lb.hidden = true; }, reduce ? 0 : 400);
+    show(lbIdx, true);
+    if (lastFocus) lastFocus.focus();
+  }
+  $('#stageOpen').addEventListener('click', lbOpen);
+  $('#lbClose').addEventListener('click', lbClose);
+  $('#lbPrev').addEventListener('click', function () { lbSet(lbIdx - 1); });
+  $('#lbNext').addEventListener('click', function () { lbSet(lbIdx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lbClose(); });
+  var sx = null;
+  $('#lbFig').addEventListener('pointerdown', function (e) { sx = e.clientX; });
+  $('#lbFig').addEventListener('pointerup', function (e) {
+    if (sx === null) return;
+    var dx = e.clientX - sx; sx = null;
+    if (Math.abs(dx) > 50) lbSet(lbIdx + (dx < 0 ? 1 : -1));
+  });
+  $('#lbFig').addEventListener('pointercancel', function () { sx = null; });
+
+  /* ---------- Credit dialog ---------- */
+  var om = $('#orbixModal'), oLast = null;
+  (function () {
+    var box = $('#orbixActions');
+    if (ORBIX.whatsapp) { var a = document.createElement('a'); a.className = 'btn btn-wa'; a.target = '_blank'; a.rel = 'noopener'; a.href = 'https://wa.me/' + ORBIX.whatsapp.replace(/\D/g, '') + '?text=' + encodeURIComponent('Hi ORBIX, I saw the Fitness Positive website and would like to talk about a website for my business.'); a.textContent = 'Message ORBIX on WhatsApp'; box.appendChild(a); }
+    if (ORBIX.email) { var m = document.createElement('a'); m.className = 'btn btn-line'; m.href = 'mailto:' + ORBIX.email; m.textContent = ORBIX.email; box.appendChild(m); }
+    if (!box.children.length) box.hidden = true;
+  })();
+  function oOpen() { oLast = document.activeElement; om.hidden = false; document.body.classList.add('locked'); requestAnimationFrame(function () { om.classList.add('show'); }); $('#orbixClose').focus(); }
+  function oClose() { om.classList.remove('show'); document.body.classList.remove('locked'); setTimeout(function () { om.hidden = true; }, reduce ? 0 : 400); if (oLast) oLast.focus(); }
+  $('#orbixOpen').addEventListener('click', oOpen);
+  $('#orbixClose').addEventListener('click', oClose);
+  om.addEventListener('click', function (e) { if (e.target === om) oClose(); });
+
+  /* ---------- Keyboard: lightbox, dialog ---------- */
+  document.addEventListener('keydown', function (e) {
+    var layer = !lb.hidden ? lb : (!om.hidden ? om : null);
+    if (!layer) return;
+    if (e.key === 'Escape') { layer === lb ? lbClose() : oClose(); return; }
+    if (layer === lb && e.key === 'ArrowRight') lbSet(lbIdx + 1);
+    if (layer === lb && e.key === 'ArrowLeft') lbSet(lbIdx - 1);
+    if (e.key === 'Tab') {
+      var f = $$('button, a[href]', layer).filter(function (x) { return x.offsetParent !== null; });
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  /* ---------- Enquiry builder ---------- */
+  var GOALS = { strength: 'Strength & muscle', fat: 'Fat loss', coach: 'Personal coaching', general: 'General fitness' };
+  var SLOTS = { morning: 'Morning (6 to 11 AM)', afternoon: 'Afternoon (11 AM to 4 PM)', evening: 'Evening (4 to 10:30 PM)' };
+  var form = $('#enq'), prev = $('#msgPreview'), waLink = $('#waLink');
+  function flashCta() { if (reduce) return; waLink.classList.remove('flash'); void waLink.offsetWidth; waLink.classList.add('flash'); }
+  function build() {
+    var goal = (form.querySelector('input[name=goal]:checked') || {}).value;
+    var slot = (form.querySelector('input[name=slot]:checked') || {}).value;
+    var name = form.elements.name.value.trim();
+    var lines = ['Hi Fitness Positive,' + (name ? ' this is ' + name + '.' : '') + " I'd like to plan a visit."];
+    if (goal) lines.push('Main goal: ' + GOALS[goal]);
+    if (slot) lines.push('Best time to come: ' + SLOTS[slot]);
+    lines.push('Could you share membership details and the best time to drop in?');
+    var msg = lines.join('\n');
+    prev.textContent = msg;
+    waLink.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+  }
+  form.addEventListener('input', function (e) { if (e.target.type === 'text') build(); });
+  form.addEventListener('change', function () { build(); flashCta(); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  $$('.row[data-goal]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var r = form.querySelector('input[name=goal][value=' + a.getAttribute('data-goal') + ']');
+      if (r) { r.checked = true; build(); flashCta(); }
+    });
+  });
+  build();
+
+  $('#yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
